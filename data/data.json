@@ -1121,7 +1121,422 @@
             "players": []
           }
         ],
-        "players": [],
+        "players": [
+          {
+            "id": "p1797011297102_0",
+            "name": "Akshay",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_1",
+            "name": "Anush",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_2",
+            "name": "Dakshu",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_3",
+            "name": "Damodara",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_4",
+            "name": "Dhanvith K",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_5",
+            "name": "Dheeraj",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_6",
+            "name": "Diksheeth Shetty",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_7",
+            "name": "Dileep",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_8",
+            "name": "Harieshchandra",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_9",
+            "name": "Harshith",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_10",
+            "name": "Jagu",
+            "category": "Bowler",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_11",
+            "name": "Karthik",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_12",
+            "name": "Keerthan",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_13",
+            "name": "Pradeep",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_14",
+            "name": "Prakash",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_15",
+            "name": "Pratheek",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_16",
+            "name": "Prathik Kana",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_17",
+            "name": "Pruthvi",
+            "category": "Bowler",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_18",
+            "name": "Ragunath",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_19",
+            "name": "Rahul",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_20",
+            "name": "Rajesh",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_21",
+            "name": "Rajesh Acharya (Montu)",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_22",
+            "name": "Rakesh Acharya",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_23",
+            "name": "Ramesh",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_24",
+            "name": "Ravi Acharya",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_25",
+            "name": "Roshan",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_26",
+            "name": "Sagar",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_27",
+            "name": "Sagar Poojary",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_28",
+            "name": "Saish",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_29",
+            "name": "Samrudh Shetty",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_30",
+            "name": "Sandeep",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_31",
+            "name": "Sandeep Kulal",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_32",
+            "name": "Santhosh Annu",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_33",
+            "name": "Sathwik",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_34",
+            "name": "Sathwik",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_35",
+            "name": "Sathwik Acharya",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_36",
+            "name": "Shreyas K",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_37",
+            "name": "Shrikanth",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_38",
+            "name": "Shrinivas",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_39",
+            "name": "Sudeer",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_40",
+            "name": "Vamshith Shetty",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_41",
+            "name": "Viggu",
+            "category": "Batsman",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_42",
+            "name": "Vishal Kumar",
+            "category": "Bowler",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_43",
+            "name": "Vishruth",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_44",
+            "name": "Vishwanath Poojary",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011297102_45",
+            "name": "Yatharth Shetty",
+            "category": "Bowler",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          }
+        ],
         "auction": {
           "currentPlayerId": null,
           "currentBid": 0,
