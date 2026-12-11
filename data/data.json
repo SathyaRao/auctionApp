@@ -1535,6 +1535,60 @@
             "status": "available",
             "soldTo": null,
             "price": 0
+          },
+          {
+            "id": "p1797011949986_0",
+            "name": "Ganesh Acharya",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011949986_1",
+            "name": "Vinya",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011949986_2",
+            "name": "Pranav",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011949986_3",
+            "name": "Prasad",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011949986_4",
+            "name": "Staraj",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
+          },
+          {
+            "id": "p1797011949986_5",
+            "name": "Sushanth Acharya",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
           }
         ],
         "auction": {
