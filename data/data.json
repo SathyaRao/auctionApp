@@ -1,9 +1,10 @@
 {
   "schema": "multi-v1",
-  "activeId": "amv6cr8v7r2g5",
+  "activeId": "amxj9tm3f1boo",
   "order": [
     "amv6cr9djcygh",
-    "amv6cr8v7r2g5"
+    "amv6cr8v7r2g5",
+    "amxj9tm3f1boo"
   ],
   "auctions": {
     "amv6cr9djcygh": {
@@ -1077,6 +1078,25 @@
           "increment": 1000,
           "wheelIds": [],
           "prevBid": null
+        }
+      }
+    },
+    "amxj9tm3f1boo": {
+      "id": "amxj9tm3f1boo",
+      "name": "Pajai Pool",
+      "state": {
+        "configured": false,
+        "purse": 100000,
+        "minSquad": 3,
+        "maxSquad": 8,
+        "teams": [],
+        "players": [],
+        "auction": {
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
+          "increment": 1000,
+          "wheelIds": null
         }
       }
     }
