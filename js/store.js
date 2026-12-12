@@ -40,6 +40,10 @@ const Store = {
   _activeId: null,    // id of the active auction within the container
   _sha: null,
   _loading: false,
+  // Ids of auctions deleted on this device. save() re-fetches the remote file and
+  // merges into it, so these must be removed from the remote copy too, otherwise
+  // a deleted auction comes back. Cleared once a GitHub write succeeds.
+  _deletedIds: [],
 
   /* ------------------------------------------------------------------ */
   /* Configuration                                                       */
@@ -143,7 +147,18 @@ const Store = {
       .filter((id) => this._container.auctions[id])
       .map((id) => {
         const a = this._container.auctions[id];
-        return { id: id, name: a.name, configured: !!(a.state && a.state.configured) };
+        // The active auction's live edits are in _data until the next save.
+        const s = (id === this._activeId && this._data) ? this._data : (a.state || {});
+        const players = Array.isArray(s.players) ? s.players : [];
+        return {
+          id: id,
+          name: a.name,
+          configured: !!s.configured,
+          teams: Array.isArray(s.teams) ? s.teams.length : 0,
+          players: players.length,
+          sold: players.filter((p) => p.status === 'sold').length,
+          live: !!(s.auction && s.auction.currentPlayerId)
+        };
       });
   },
 
@@ -269,6 +284,9 @@ const Store = {
         try {
           const remoteRaw = atob((existing.content || '').replace(/\n/g, ''));
           const remote = this._toContainer(JSON.parse(decodeURIComponent(escape(remoteRaw))));
+          // Apply deletions made on this device so they are not resurrected.
+          this._deletedIds.forEach((id) => { delete remote.auctions[id]; });
+          remote.order = remote.order.filter((id) => remote.auctions[id]);
           // Start from the remote container, then apply our active auction.
           remote.auctions[this._activeId] = this._container.auctions[this._activeId];
           if (remote.order.indexOf(this._activeId) === -1) remote.order.push(this._activeId);
@@ -305,6 +323,7 @@ const Store = {
 
       const result = await putResp.json();
       this._sha = result.content.sha;
+      this._deletedIds = [];
       return true;
     } catch (error) {
       console.error('Error saving to GitHub:', error);
@@ -384,7 +403,10 @@ const Store = {
     const targetId = id || this._activeId;
     if (!this._container || !this._container.auctions[targetId]) return null;
     if (this._container.order.length <= 1) return null; // keep at least one
+    // Fold pending edits of the active auction in before removing anything.
+    this._syncActiveIntoContainer();
     delete this._container.auctions[targetId];
+    if (this._deletedIds.indexOf(targetId) === -1) this._deletedIds.push(targetId);
     this._container.order = this._container.order.filter((x) => x !== targetId);
     if (this._activeId === targetId) {
       this._activate(this._container.order[0]);

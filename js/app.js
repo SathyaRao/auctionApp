@@ -1316,14 +1316,28 @@
     }
   }
 
-  // Remove every player from the pool (does not touch teams/purses).
+  // Delete the whole player pool of this auction. Sold players are removed from
+  // their teams and the price paid is refunded, so rosters and purses stay
+  // consistent (teams themselves are kept).
   function deleteAllPlayers() {
+    if (VIEW_ONLY) return;
     if (state.players.length === 0) {
       return toast('There are no players to delete', 'error');
     }
-    if (!confirm('Delete ALL ' + state.players.length + ' players from the pool? This cannot be undone.')) {
+    var sold = state.players.filter(function (p) { return p.status === 'sold'; });
+    var msg = 'Delete the player pool (' + state.players.length + ' players)? This cannot be undone.';
+    if (sold.length) {
+      msg += '\n\n' + sold.length + ' sold player(s) will be removed from their teams and the price refunded to the team purse.';
+    }
+    if (state.auction.currentPlayerId) msg += '\nThe current bidding will be stopped.';
+    if (!confirm(msg)) {
       return;
     }
+    sold.forEach(function (p) {
+      var team = getTeam(p.soldTo);
+      if (team) team.purse = Math.round((team.purse + (p.price || 0)) * 100) / 100;
+    });
+    state.teams.forEach(function (t) { t.players = []; });
     state.players = [];
     // Clear anything that referenced players.
     state.auction.currentPlayerId = null;
@@ -1331,10 +1345,8 @@
     state.auction.leadingTeamId = null;
     state.auction.wheelIds = [];
     save();
-    renderPlayers();
-    renderAuction();
-    renderWheel();
-    toast('All players deleted', 'success');
+    renderAll();
+    toast('Player pool deleted', 'success');
   }
 
   // Parse "Name, Category, BasePrice" lines and add them to the pool.
@@ -1469,6 +1481,7 @@
     // Disable Delete when only one auction remains.
     var delBtn = $('deleteAuctionBtn');
     if (delBtn) delBtn.disabled = auctions.length <= 1;
+    renderAuctionManager();
   }
 
   // Switch to another auction: swap the in-memory state and re-render the right view.
@@ -1530,25 +1543,66 @@
   }
 
   function deleteCurrentAuction() {
+    deleteAuctionById(Store.getActiveId());
+  }
+
+  // Delete any auction (active or a previous one) after confirmation.
+  function deleteAuctionById(id) {
+    if (VIEW_ONLY) return;
     var auctions = Store.listAuctions();
     if (auctions.length <= 1) {
       return toast('Cannot delete the only auction', 'error');
     }
-    var current = auctions.filter(function (a) { return a.id === Store.getActiveId(); })[0];
-    var label = current ? current.name : 'this auction';
-    if (!confirm('Delete "' + label + '"? This permanently removes its teams, players and results.')) return;
+    var target = auctions.filter(function (a) { return a.id === id; })[0];
+    if (!target) return toast('Auction not found', 'error');
+    var wasActive = id === Store.getActiveId();
+    var msg = 'Delete "' + target.name + '"? This permanently removes its ' + target.teams + ' team(s), ' +
+      target.players + ' player(s) and all results.';
+    if (target.live) msg += '\n\nA player is currently up for bidding in this auction.';
+    if (!confirm(msg)) return;
     setSyncBadge('saving');
-    Store.deleteAuction(Store.getActiveId()).then(function (newActiveId) {
+    Store.deleteAuction(id).then(function (newActiveId) {
       if (!newActiveId) {
         toast('Could not delete auction', 'error');
         return;
       }
-      state = Store.get();
-      Store._data = state;
       setSyncBadge(Store.isConfigured() ? 'synced' : 'local');
-      applyActiveAuctionToUI();
+      if (wasActive) {
+        state = Store.get();
+        Store._data = state;
+        applyActiveAuctionToUI();
+      }
       renderAuctionPicker();
-      toast('Auction "' + label + '" deleted', 'success');
+      toast('Auction "' + target.name + '" deleted', 'success');
+    });
+  }
+
+  // Settings > Manage auctions: every auction with its size and a Delete button.
+  function renderAuctionManager() {
+    var list = $('auctionManagerList');
+    if (!list) return;
+    var auctions = Store.listAuctions();
+    var activeId = Store.getActiveId();
+    list.innerHTML = '';
+    auctions.forEach(function (a) {
+      var row = el('div', 'auction-manager-row');
+      var info = el('div', 'auction-manager-info');
+      var name = el('strong');
+      name.textContent = a.name + (a.id === activeId ? ' (current)' : '');
+      var meta = el('span', 'muted');
+      meta.textContent = a.configured
+        ? a.teams + ' teams, ' + a.players + ' players, ' + a.sold + ' sold' + (a.live ? ', bidding in progress' : '')
+        : 'not started';
+      info.appendChild(name);
+      info.appendChild(meta);
+      var del = el('button', 'btn warn');
+      del.textContent = 'Delete';
+      del.disabled = auctions.length <= 1;
+      del.title = del.disabled ? 'At least one auction must remain' : 'Delete ' + a.name;
+      del.addEventListener('click', function () { deleteAuctionById(a.id); });
+      row.appendChild(info);
+      row.appendChild(del);
+      list.appendChild(row);
     });
   }
 

@@ -229,7 +229,7 @@
             <button class="btn primary" id="addPlayerBtn">Add player</button>
             <button class="btn ghost" id="bulkUploadBtn">Bulk upload</button>
             <button class="btn ghost" id="exportPlayersPdfBtn">Export list (PDF)</button>
-            <button class="btn warn" id="deleteAllPlayersBtn">Delete all</button>
+            <button class="btn warn" id="deleteAllPlayersBtn" title="Delete every player in this auction's pool">Delete pool</button>
           </div>
         </div>
 
@@ -281,6 +281,15 @@
 
     <!-- ============ SETTINGS VIEW ============ -->
     <section id="view-settings" class="view" hidden>
+      <div class="card settings-card">
+        <h2>Manage auctions</h2>
+        <p class="muted">
+          Delete the current or a previous auction, including its teams, players and results.
+          At least one auction always remains.
+        </p>
+        <div class="auction-manager-list" id="auctionManagerList"></div>
+      </div>
+
       <div class="card settings-card">
         <h2>Storage settings</h2>
         <p class="muted">
