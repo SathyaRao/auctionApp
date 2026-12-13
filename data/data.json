@@ -1619,7 +1619,7 @@
             "name": "Ganesh Acharya",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           }
@@ -1643,8 +1643,7 @@
             "p1797011949986_3",
             "p1797011949986_4",
             "p1797086214367_2",
-            "p1797149933039",
-            "p1797149952097"
+            "p1797149933039"
           ],
           "prevBid": null
         }
