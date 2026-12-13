@@ -1427,7 +1427,7 @@
             "name": "Sathwik",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1646,7 +1646,6 @@
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_19",
-            "p1797011297102_34",
             "p1797011949986_2",
             "p1797011949986_3",
             "p1797086214367_1"
