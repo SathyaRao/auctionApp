@@ -1644,10 +1644,7 @@
             "p1797086214367_2",
             "p1797149933039"
           ],
-          "prevBid": {
-            "currentBid": 24000,
-            "leadingTeamId": "t1"
-          }
+          "prevBid": null
         }
       }
     }
