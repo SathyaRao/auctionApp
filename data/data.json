@@ -1135,13 +1135,14 @@
           {
             "id": "t4",
             "name": "Pratham Eagles",
-            "purse": 53000,
+            "purse": 40000,
             "players": [
               "p1797011297102_15",
               "p1797086214367_3",
               "p1797011949986_0",
               "p1797011297102_40",
-              "p1797011297102_36"
+              "p1797011297102_36",
+              "p1797011297102_8"
             ]
           }
         ],
@@ -1223,9 +1224,9 @@
             "name": "Harieshchandra",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 13000
           },
           {
             "id": "p1797011297102_9",
@@ -1625,12 +1626,11 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_8",
-          "currentBid": 13000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
-            "p1797011297102_8",
             "p1797011297102_14",
             "p1797011297102_17",
             "p1797011297102_28",
@@ -1645,10 +1645,7 @@
             "p1797086214367_2",
             "p1797149933039"
           ],
-          "prevBid": {
-            "currentBid": 12000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
