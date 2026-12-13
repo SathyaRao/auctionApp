@@ -1100,7 +1100,9 @@
             "id": "t1",
             "name": "Mithilla Black Tigers",
             "purse": 100000,
-            "players": []
+            "players": [
+              "p1797011297102_0"
+            ]
           },
           {
             "id": "t2",
@@ -1127,8 +1129,8 @@
             "name": "Akshay",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t1",
             "price": 0
           },
           {
