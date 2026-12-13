@@ -1556,7 +1556,7 @@
             "name": "Prasad",
             "category": "All-rounder",
             "base": 1000,
-            "status": "unsold",
+            "status": "available",
             "soldTo": null,
             "price": 0
           },
@@ -1574,7 +1574,7 @@
             "name": "Sushanth Acharya",
             "category": "All-rounder",
             "base": 1000,
-            "status": "unsold",
+            "status": "available",
             "soldTo": null,
             "price": 0
           },
