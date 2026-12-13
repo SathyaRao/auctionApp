@@ -1127,13 +1127,14 @@
           {
             "id": "t3",
             "name": "Baakyar Tigers",
-            "purse": 35000,
+            "purse": 20000,
             "players": [
               "p1797011297102_37",
               "p1797011297102_3",
               "p1797011297102_7",
               "p1797011297102_27",
-              "p1797011297102_11"
+              "p1797011297102_11",
+              "p1797011297102_24"
             ]
           },
           {
@@ -1341,9 +1342,9 @@
             "name": "Ravi Acharya",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 15000
           },
           {
             "id": "p1797011297102_26",
@@ -1626,9 +1627,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_24",
-          "currentBid": 15000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1636,7 +1637,6 @@
             "p1797011297102_14",
             "p1797011297102_15",
             "p1797011297102_17",
-            "p1797011297102_24",
             "p1797011297102_28",
             "p1797011297102_29",
             "p1797011297102_30",
@@ -1656,10 +1656,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 14000,
-            "leadingTeamId": "t1"
-          }
+          "prevBid": null
         }
       }
     }
