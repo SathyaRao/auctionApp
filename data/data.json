@@ -1123,12 +1123,13 @@
           {
             "id": "t3",
             "name": "Baakyar Tigers",
-            "purse": 71000,
+            "purse": 35000,
             "players": [
               "p1797011297102_37",
               "p1797011297102_3",
               "p1797011297102_7",
-              "p1797011297102_27"
+              "p1797011297102_27",
+              "p1797011297102_11"
             ]
           },
           {
@@ -1237,9 +1238,9 @@
             "name": "Karthik",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 36000
           },
           {
             "id": "p1797011297102_13",
@@ -1621,15 +1622,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_11",
-          "currentBid": 36000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
             "p1797011297102_8",
             "p1797011297102_9",
-            "p1797011297102_11",
             "p1797011297102_14",
             "p1797011297102_15",
             "p1797011297102_17",
@@ -1658,10 +1658,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 35000,
-            "leadingTeamId": "t4"
-          }
+          "prevBid": null
         }
       }
     }
