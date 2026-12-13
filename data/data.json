@@ -1115,7 +1115,6 @@
             "name": "Team Umamaheshwara",
             "purse": 61000,
             "players": [
-              "p1797011297102_42",
               "p1797011297102_20",
               "p1797011297102_33",
               "p1797011297102_31"
@@ -1487,8 +1486,8 @@
             "name": "Vishal Kumar",
             "category": "Bowler",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t2",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
