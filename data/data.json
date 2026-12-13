@@ -1228,15 +1228,6 @@
             "price": 0
           },
           {
-            "id": "p1797011297102_10",
-            "name": "Jagu",
-            "category": "Bowler",
-            "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
-          },
-          {
             "id": "p1797011297102_11",
             "name": "Karthik",
             "category": "All-rounder",
