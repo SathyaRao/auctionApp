@@ -1121,11 +1121,12 @@
           {
             "id": "t3",
             "name": "Baakyar Tigers",
-            "purse": 90000,
+            "purse": 71000,
             "players": [
               "p1797011297102_37",
               "p1797011297102_3",
-              "p1797011297102_7"
+              "p1797011297102_7",
+              "p1797011297102_27"
             ]
           },
           {
@@ -1351,9 +1352,9 @@
             "name": "Sagar Poojary",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 19000
           },
           {
             "id": "p1797011297102_28",
@@ -1618,9 +1619,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_27",
-          "currentBid": 19000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1635,7 +1636,6 @@
             "p1797011297102_19",
             "p1797011297102_23",
             "p1797011297102_24",
-            "p1797011297102_27",
             "p1797011297102_28",
             "p1797011297102_29",
             "p1797011297102_30",
@@ -1661,10 +1661,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 18000,
-            "leadingTeamId": "t1"
-          }
+          "prevBid": null
         }
       }
     }
