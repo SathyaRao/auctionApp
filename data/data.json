@@ -1134,12 +1134,13 @@
           {
             "id": "t4",
             "name": "Pratham Eagles",
-            "purse": 60000,
+            "purse": 53000,
             "players": [
               "p1797011297102_15",
               "p1797086214367_3",
               "p1797011949986_0",
-              "p1797011297102_40"
+              "p1797011297102_40",
+              "p1797011297102_36"
             ]
           }
         ],
@@ -1428,9 +1429,9 @@
             "name": "Shreyas K",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 7000
           },
           {
             "id": "p1797011297102_37",
@@ -1623,9 +1624,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_36",
-          "currentBid": 7000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1636,7 +1637,6 @@
             "p1797011297102_29",
             "p1797011297102_34",
             "p1797011297102_35",
-            "p1797011297102_36",
             "p1797011297102_43",
             "p1797011297102_45",
             "p1797011949986_1",
@@ -1646,10 +1646,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 6000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
