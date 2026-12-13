@@ -1141,7 +1141,7 @@
           {
             "id": "t4",
             "name": "Pratham Eagles",
-            "purse": 26000,
+            "purse": 17000,
             "players": [
               "p1797011297102_15",
               "p1797086214367_3",
@@ -1149,7 +1149,8 @@
               "p1797011297102_40",
               "p1797011297102_36",
               "p1797011297102_8",
-              "p1797011297102_29"
+              "p1797011297102_29",
+              "p1797011297102_45"
             ]
           }
         ],
@@ -1519,9 +1520,9 @@
             "name": "Yatharth Shetty",
             "category": "Bowler",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 9000
           },
           {
             "id": "p1797011949986_0",
@@ -1633,17 +1634,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_45",
-          "currentBid": 8000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
-          "wheelIds": [
-            "p1797011297102_45"
-          ],
-          "prevBid": {
-            "currentBid": 7000,
-            "leadingTeamId": "t4"
-          }
+          "wheelIds": [],
+          "prevBid": null
         }
       }
     }
