@@ -1544,7 +1544,7 @@
             "name": "Vinya",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1640,14 +1640,13 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011949986_1",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_19",
             "p1797011297102_34",
-            "p1797011949986_1",
             "p1797011949986_2",
             "p1797011949986_3",
             "p1797086214367_1"
