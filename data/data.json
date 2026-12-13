@@ -1141,12 +1141,13 @@
           {
             "id": "t4",
             "name": "Pratham Eagles",
-            "purse": 86000,
+            "purse": 81000,
             "players": [
               "p1797011297102_13",
               "p1797011297102_16",
               "p1797011297102_15",
-              "p1797086214367_3"
+              "p1797086214367_3",
+              "p1797011949986_0"
             ]
           }
         ],
@@ -1525,9 +1526,9 @@
             "name": "Ganesh Acharya",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 5000
           },
           {
             "id": "p1797011949986_1",
@@ -1630,9 +1631,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011949986_0",
-          "currentBid": 5000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1648,7 +1649,6 @@
             "p1797011297102_41",
             "p1797011297102_43",
             "p1797011297102_45",
-            "p1797011949986_0",
             "p1797011949986_1",
             "p1797011949986_3",
             "p1797011949986_4",
@@ -1656,10 +1656,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 4000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
