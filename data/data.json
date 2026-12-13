@@ -1318,15 +1318,6 @@
             "price": 0
           },
           {
-            "id": "p1797011297102_21",
-            "name": "Rajesh Acharya (Montu)",
-            "category": "Batsman",
-            "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
-          },
-          {
             "id": "p1797011297102_22",
             "name": "Rakesh Acharya",
             "category": "All-rounder",
