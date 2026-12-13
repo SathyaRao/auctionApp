@@ -1105,7 +1105,7 @@
           {
             "id": "t1",
             "name": "Mithilla Black Tigers",
-            "purse": 3000,
+            "purse": 2000,
             "players": [
               "p1797011297102_6",
               "p1797011297102_44",
@@ -1113,7 +1113,8 @@
               "p1797011297102_30",
               "p1797011297102_1",
               "p1797011297102_43",
-              "p1797011297102_26"
+              "p1797011297102_26",
+              "p1797086214365_0"
             ]
           },
           {
@@ -1585,9 +1586,9 @@
             "name": "Giridhar Bhat",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 1000
           },
           {
             "id": "p1797086214367_1",
@@ -1636,9 +1637,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797086214365_0",
-          "currentBid": 1000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_0",
@@ -1651,14 +1652,10 @@
             "p1797011949986_2",
             "p1797011949986_3",
             "p1797011949986_5",
-            "p1797086214365_0",
             "p1797086214367_1",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
