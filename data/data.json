@@ -1439,7 +1439,7 @@
             "name": "Shrinivas",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1529,7 +1529,7 @@
             "name": "Pranav",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1616,8 +1616,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011949986_2",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -1644,7 +1644,6 @@
             "p1797011297102_34",
             "p1797011297102_35",
             "p1797011297102_36",
-            "p1797011297102_38",
             "p1797011297102_39",
             "p1797011297102_40",
             "p1797011297102_41",
@@ -1653,7 +1652,6 @@
             "p1797011297102_45",
             "p1797011949986_0",
             "p1797011949986_1",
-            "p1797011949986_2",
             "p1797011949986_3",
             "p1797011949986_4",
             "p1797011949986_5",
