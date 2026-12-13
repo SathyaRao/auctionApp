@@ -1363,15 +1363,6 @@
             "price": 0
           },
           {
-            "id": "p1797011297102_25",
-            "name": "Roshan",
-            "category": "Batsman",
-            "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
-          },
-          {
             "id": "p1797011297102_26",
             "name": "Sagar",
             "category": "Batsman",
