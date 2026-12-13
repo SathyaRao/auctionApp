@@ -1102,12 +1102,13 @@
           {
             "id": "t1",
             "name": "Mithilla Black Tigers",
-            "purse": 72000,
+            "purse": 62000,
             "players": [
               "p1797011297102_0",
               "p1797011297102_22",
               "p1797011297102_6",
-              "p1797011297102_44"
+              "p1797011297102_44",
+              "p1797011297102_39"
             ]
           },
           {
@@ -1454,9 +1455,9 @@
             "name": "Sudeer",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 10000
           },
           {
             "id": "p1797011297102_40",
@@ -1622,9 +1623,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_39",
-          "currentBid": 10000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1643,7 +1644,6 @@
             "p1797011297102_34",
             "p1797011297102_35",
             "p1797011297102_36",
-            "p1797011297102_39",
             "p1797011297102_40",
             "p1797011297102_41",
             "p1797011297102_43",
@@ -1658,10 +1658,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 9000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
