@@ -1555,7 +1555,7 @@
             "name": "Prasad",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1633,14 +1633,13 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011949986_3",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_45",
-            "p1797011949986_1",
-            "p1797011949986_3"
+            "p1797011949986_1"
           ],
           "prevBid": null
         }
