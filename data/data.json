@@ -1295,7 +1295,7 @@
             "name": "Ragunath",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
