@@ -1141,11 +1141,12 @@
           {
             "id": "t4",
             "name": "Pratham Eagles",
-            "purse": 93000,
+            "purse": 86000,
             "players": [
               "p1797011297102_13",
               "p1797011297102_16",
-              "p1797011297102_15"
+              "p1797011297102_15",
+              "p1797086214367_3"
             ]
           }
         ],
@@ -1605,9 +1606,9 @@
             "name": "Rajesh Bhat",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 7000
           },
           {
             "id": "p1797149933039",
@@ -1629,9 +1630,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797086214367_3",
-          "currentBid": 7000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1652,14 +1653,10 @@
             "p1797011949986_3",
             "p1797011949986_4",
             "p1797086214367_2",
-            "p1797086214367_3",
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 6000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
