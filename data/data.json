@@ -1095,8 +1095,6 @@
             "name": "Shri Durga Warriors",
             "purse": 24000,
             "players": [
-              "p1797011297102_18",
-              "p1797011297102_5",
               "p1797011297102_9",
               "p1797011297102_23"
             ]
@@ -1203,8 +1201,8 @@
             "name": "Dheeraj",
             "category": "All-rounder",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t0",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
@@ -1302,8 +1300,8 @@
             "name": "Ragunath",
             "category": "All-rounder",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t0",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
