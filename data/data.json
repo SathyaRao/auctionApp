@@ -1132,13 +1132,14 @@
           {
             "id": "t3",
             "name": "Baakyar Tigers",
-            "purse": 10000,
+            "purse": 9000,
             "players": [
               "p1797011297102_7",
               "p1797011297102_27",
               "p1797011297102_11",
               "p1797011297102_24",
-              "p1797011297102_41"
+              "p1797011297102_41",
+              "p1797011297102_4"
             ]
           },
           {
@@ -1199,9 +1200,9 @@
             "name": "Dhanvith K",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 1000
           },
           {
             "id": "p1797011297102_5",
@@ -1637,13 +1638,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_4",
-          "currentBid": 1000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_0",
-            "p1797011297102_4",
             "p1797011297102_19",
             "p1797011297102_28",
             "p1797011297102_34",
@@ -1654,10 +1654,7 @@
             "p1797086214367_1",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
