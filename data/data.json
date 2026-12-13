@@ -1565,7 +1565,7 @@
             "name": "Giridhar Bhat",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1616,8 +1616,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797086214365_0",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -1655,7 +1655,6 @@
             "p1797011949986_3",
             "p1797011949986_4",
             "p1797011949986_5",
-            "p1797086214365_0",
             "p1797086214367_1",
             "p1797086214367_2",
             "p1797086214367_3",
