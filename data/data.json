@@ -1094,7 +1094,9 @@
             "id": "t0",
             "name": "Shri Durga Warriors",
             "purse": 100000,
-            "players": []
+            "players": [
+              "p1797011297102_18"
+            ]
           },
           {
             "id": "t1",
@@ -1292,8 +1294,8 @@
             "name": "Ragunath",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t0",
             "price": 0
           },
           {
