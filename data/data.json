@@ -1093,7 +1093,7 @@
           {
             "id": "t0",
             "name": "Shri Durga Warriors",
-            "purse": 4000,
+            "purse": 3000,
             "players": [
               "p1797011297102_9",
               "p1797011297102_23",
@@ -1101,7 +1101,8 @@
               "p1797011297102_17",
               "p1797149933039",
               "p1797011949986_2",
-              "p1797011297102_34"
+              "p1797011297102_34",
+              "p1797011949986_1"
             ]
           },
           {
@@ -1549,9 +1550,9 @@
             "name": "Vinya",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 1000
           },
           {
             "id": "p1797011949986_2",
@@ -1645,17 +1646,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011949986_1",
-          "currentBid": 1000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
-          "wheelIds": [
-            "p1797011949986_1"
-          ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "wheelIds": [],
+          "prevBid": null
         }
       }
     }
