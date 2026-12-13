@@ -1116,11 +1116,12 @@
           {
             "id": "t2",
             "name": "Team Umamaheshwara",
-            "purse": 70000,
+            "purse": 61000,
             "players": [
               "p1797011297102_42",
               "p1797011297102_20",
-              "p1797011297102_33"
+              "p1797011297102_33",
+              "p1797011297102_31"
             ]
           },
           {
@@ -1394,9 +1395,9 @@
             "name": "Sandeep Kulal",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 9000
           },
           {
             "id": "p1797011297102_33",
@@ -1625,9 +1626,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_31",
-          "currentBid": 9000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1639,7 +1640,6 @@
             "p1797011297102_28",
             "p1797011297102_29",
             "p1797011297102_30",
-            "p1797011297102_31",
             "p1797011297102_34",
             "p1797011297102_35",
             "p1797011297102_36",
@@ -1657,10 +1657,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 8000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
