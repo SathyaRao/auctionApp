@@ -1104,8 +1104,6 @@
             "name": "Mithilla Black Tigers",
             "purse": 52000,
             "players": [
-              "p1797011297102_0",
-              "p1797011297102_22",
               "p1797011297102_6",
               "p1797011297102_44",
               "p1797011297102_39",
@@ -1156,8 +1154,8 @@
             "name": "Akshay",
             "category": "All-rounder",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t1",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
@@ -1327,8 +1325,8 @@
             "name": "Rakesh Acharya",
             "category": "All-rounder",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t1",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
