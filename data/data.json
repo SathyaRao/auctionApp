@@ -1141,10 +1141,11 @@
           {
             "id": "t4",
             "name": "Pratham Eagles",
-            "purse": 100000,
+            "purse": 93000,
             "players": [
               "p1797011297102_13",
-              "p1797011297102_16"
+              "p1797011297102_16",
+              "p1797011297102_15"
             ]
           }
         ],
@@ -1271,9 +1272,9 @@
             "name": "Pratheek",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 7000
           },
           {
             "id": "p1797011297102_16",
@@ -1628,15 +1629,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_15",
-          "currentBid": 6000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": "p1797086214367_3",
+          "currentBid": 1000,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
             "p1797011297102_8",
             "p1797011297102_14",
-            "p1797011297102_15",
             "p1797011297102_17",
             "p1797011297102_28",
             "p1797011297102_29",
@@ -1656,10 +1656,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 5000,
-            "leadingTeamId": "t4"
-          }
+          "prevBid": null
         }
       }
     }
