@@ -1642,16 +1642,16 @@
         ],
         "auction": {
           "currentPlayerId": "p1797011297102_19",
-          "currentBid": 6000,
-          "leadingTeamId": "t2",
+          "currentBid": 7000,
+          "leadingTeamId": "t3",
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_19",
             "p1797086214367_1"
           ],
           "prevBid": {
-            "currentBid": 5000,
-            "leadingTeamId": "t3"
+            "currentBid": 6000,
+            "leadingTeamId": "t2"
           }
         }
       }
