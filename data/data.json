@@ -1102,10 +1102,11 @@
           {
             "id": "t1",
             "name": "Mithilla Black Tigers",
-            "purse": 100000,
+            "purse": 76000,
             "players": [
               "p1797011297102_0",
-              "p1797011297102_22"
+              "p1797011297102_22",
+              "p1797011297102_6"
             ]
           },
           {
@@ -1196,9 +1197,9 @@
             "name": "Diksheeth Shetty",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 24000
           },
           {
             "id": "p1797011297102_7",
@@ -1616,15 +1617,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_6",
-          "currentBid": 24000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
             "p1797011297102_2",
             "p1797011297102_4",
-            "p1797011297102_6",
             "p1797011297102_7",
             "p1797011297102_8",
             "p1797011297102_9",
@@ -1661,10 +1661,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 23000,
-            "leadingTeamId": "t3"
-          }
+          "prevBid": null
         }
       }
     }
