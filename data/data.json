@@ -1121,10 +1121,11 @@
           {
             "id": "t3",
             "name": "Baakyar Tigers",
-            "purse": 100000,
+            "purse": 90000,
             "players": [
               "p1797011297102_37",
-              "p1797011297102_3"
+              "p1797011297102_3",
+              "p1797011297102_7"
             ]
           },
           {
@@ -1206,9 +1207,9 @@
             "name": "Dileep",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 10000
           },
           {
             "id": "p1797011297102_8",
@@ -1617,15 +1618,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_7",
-          "currentBid": 10000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": "p1797011297102_27",
+          "currentBid": 1000,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
             "p1797011297102_2",
             "p1797011297102_4",
-            "p1797011297102_7",
             "p1797011297102_8",
             "p1797011297102_9",
             "p1797011297102_11",
@@ -1661,10 +1661,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 9000,
-            "leadingTeamId": "t2"
-          }
+          "prevBid": null
         }
       }
     }
