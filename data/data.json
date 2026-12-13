@@ -1105,14 +1105,15 @@
           {
             "id": "t1",
             "name": "Mithilla Black Tigers",
-            "purse": 4000,
+            "purse": 3000,
             "players": [
               "p1797011297102_6",
               "p1797011297102_44",
               "p1797011297102_39",
               "p1797011297102_30",
               "p1797011297102_1",
-              "p1797011297102_43"
+              "p1797011297102_43",
+              "p1797011297102_26"
             ]
           },
           {
@@ -1358,9 +1359,9 @@
             "name": "Sagar",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 1000
           },
           {
             "id": "p1797011297102_27",
@@ -1634,9 +1635,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_26",
-          "currentBid": 1000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_0",
@@ -1644,7 +1645,6 @@
             "p1797011297102_3",
             "p1797011297102_4",
             "p1797011297102_19",
-            "p1797011297102_26",
             "p1797011297102_28",
             "p1797011297102_34",
             "p1797011297102_38",
@@ -1656,10 +1656,7 @@
             "p1797086214367_1",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
