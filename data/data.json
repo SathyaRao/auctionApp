@@ -1583,7 +1583,7 @@
             "name": "Giridhar Bhat",
             "category": "Batsman",
             "base": 1000,
-            "status": "unsold",
+            "status": "available",
             "soldTo": null,
             "price": 0
           },
@@ -1592,7 +1592,7 @@
             "name": "Pradhyumna",
             "category": "Batsman",
             "base": 1000,
-            "status": "unsold",
+            "status": "available",
             "soldTo": null,
             "price": 0
           },
