@@ -1118,11 +1118,12 @@
           {
             "id": "t2",
             "name": "Team Umamaheshwara",
-            "purse": 54000,
+            "purse": 53000,
             "players": [
               "p1797011297102_33",
               "p1797011297102_31",
-              "p1797086214367_2"
+              "p1797086214367_2",
+              "p1797011949986_4"
             ]
           },
           {
@@ -1563,9 +1564,9 @@
             "name": "Staraj",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 1000
           },
           {
             "id": "p1797011949986_5",
@@ -1632,20 +1633,16 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011949986_4",
-          "currentBid": 1000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_45",
             "p1797011949986_1",
-            "p1797011949986_3",
-            "p1797011949986_4"
+            "p1797011949986_3"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
