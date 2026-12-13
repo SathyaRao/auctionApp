@@ -1121,7 +1121,7 @@
           {
             "id": "t2",
             "name": "Team Umamaheshwara",
-            "purse": 35000,
+            "purse": 27000,
             "players": [
               "p1797011297102_33",
               "p1797011297102_31",
@@ -1129,7 +1129,8 @@
               "p1797011949986_4",
               "p1797011297102_2",
               "p1797011297102_38",
-              "p1797011297102_19"
+              "p1797011297102_19",
+              "p1797086214367_1"
             ]
           },
           {
@@ -1600,9 +1601,9 @@
             "name": "Pradhyumna",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 8000
           },
           {
             "id": "p1797086214367_2",
@@ -1642,17 +1643,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797086214367_1",
-          "currentBid": 8000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
-          "wheelIds": [
-            "p1797086214367_1"
-          ],
-          "prevBid": {
-            "currentBid": 7000,
-            "leadingTeamId": "t3"
-          }
+          "wheelIds": [],
+          "prevBid": null
         }
       }
     }
