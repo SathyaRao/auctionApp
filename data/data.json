@@ -1141,13 +1141,14 @@
           {
             "id": "t4",
             "name": "Pratham Eagles",
-            "purse": 81000,
+            "purse": 60000,
             "players": [
               "p1797011297102_13",
               "p1797011297102_16",
               "p1797011297102_15",
               "p1797086214367_3",
-              "p1797011949986_0"
+              "p1797011949986_0",
+              "p1797011297102_40"
             ]
           }
         ],
@@ -1472,9 +1473,9 @@
             "name": "Vamshith Shetty",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 21000
           },
           {
             "id": "p1797011297102_41",
@@ -1631,9 +1632,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_40",
-          "currentBid": 21000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1645,7 +1646,6 @@
             "p1797011297102_34",
             "p1797011297102_35",
             "p1797011297102_36",
-            "p1797011297102_40",
             "p1797011297102_41",
             "p1797011297102_43",
             "p1797011297102_45",
@@ -1656,10 +1656,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 20000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
