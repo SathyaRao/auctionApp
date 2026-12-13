@@ -1124,7 +1124,6 @@
             "name": "Baakyar Tigers",
             "purse": 20000,
             "players": [
-              "p1797011297102_37",
               "p1797011297102_3",
               "p1797011297102_7",
               "p1797011297102_27",
@@ -1440,8 +1439,8 @@
             "name": "Shrikanth",
             "category": "All-rounder",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t3",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
