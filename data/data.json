@@ -1093,11 +1093,12 @@
           {
             "id": "t0",
             "name": "Shri Durga Warriors",
-            "purse": 16000,
+            "purse": 11000,
             "players": [
               "p1797011297102_9",
               "p1797011297102_23",
-              "p1797011297102_14"
+              "p1797011297102_14",
+              "p1797011297102_17"
             ]
           },
           {
@@ -1289,9 +1290,9 @@
             "name": "Pruthvi",
             "category": "Bowler",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 5000
           },
           {
             "id": "p1797011297102_18",
@@ -1628,13 +1629,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_17",
-          "currentBid": 4000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": "p1797011297102_13",
+          "currentBid": 1000,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_13",
-            "p1797011297102_17",
             "p1797011297102_35",
             "p1797011297102_37",
             "p1797011297102_43",
@@ -1645,10 +1645,7 @@
             "p1797086214367_2",
             "p1797149933039"
           ],
-          "prevBid": {
-            "currentBid": 3000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
