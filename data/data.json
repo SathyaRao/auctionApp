@@ -1194,7 +1194,7 @@
             "name": "Dheeraj",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1623,8 +1623,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_5",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
