@@ -1113,7 +1113,8 @@
             "name": "Team Umamaheshwara",
             "purse": 100000,
             "players": [
-              "p1797011297102_42"
+              "p1797011297102_42",
+              "p1797011297102_20"
             ]
           },
           {
@@ -1315,8 +1316,8 @@
             "name": "Rajesh",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t2",
             "price": 0
           },
           {
