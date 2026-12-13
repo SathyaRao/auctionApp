@@ -1093,11 +1093,12 @@
           {
             "id": "t0",
             "name": "Shri Durga Warriors",
-            "purse": 54000,
+            "purse": 24000,
             "players": [
               "p1797011297102_18",
               "p1797011297102_5",
-              "p1797011297102_9"
+              "p1797011297102_9",
+              "p1797011297102_23"
             ]
           },
           {
@@ -1330,9 +1331,9 @@
             "name": "Ramesh",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 30000
           },
           {
             "id": "p1797011297102_24",
@@ -1624,9 +1625,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_23",
-          "currentBid": 30000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1634,7 +1635,6 @@
             "p1797011297102_14",
             "p1797011297102_15",
             "p1797011297102_17",
-            "p1797011297102_23",
             "p1797011297102_24",
             "p1797011297102_28",
             "p1797011297102_29",
@@ -1657,10 +1657,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 29000,
-            "leadingTeamId": "t4"
-          }
+          "prevBid": null
         }
       }
     }
