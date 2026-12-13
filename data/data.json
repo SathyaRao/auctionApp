@@ -1113,10 +1113,11 @@
           {
             "id": "t2",
             "name": "Team Umamaheshwara",
-            "purse": 100000,
+            "purse": 70000,
             "players": [
               "p1797011297102_42",
-              "p1797011297102_20"
+              "p1797011297102_20",
+              "p1797011297102_33"
             ]
           },
           {
@@ -1398,9 +1399,9 @@
             "name": "Sathwik",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 30000
           },
           {
             "id": "p1797011297102_34",
@@ -1620,9 +1621,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_33",
-          "currentBid": 30000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": "p1797011297102_4",
+          "currentBid": 1000,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1640,7 +1641,6 @@
             "p1797011297102_29",
             "p1797011297102_30",
             "p1797011297102_31",
-            "p1797011297102_33",
             "p1797011297102_34",
             "p1797011297102_35",
             "p1797011297102_36",
@@ -1659,10 +1659,7 @@
             "p1797149933039",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 29000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
