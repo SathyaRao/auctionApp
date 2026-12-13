@@ -1122,7 +1122,8 @@
             "name": "Baakyar Tigers",
             "purse": 100000,
             "players": [
-              "p1797011297102_37"
+              "p1797011297102_37",
+              "p1797011297102_3"
             ]
           },
           {
@@ -1165,8 +1166,8 @@
             "name": "Damodara",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t3",
             "price": 0
           },
           {
