@@ -1,6 +1,6 @@
 {
   "schema": "multi-v1",
-  "activeId": "amv6cr8v7r2g5",
+  "activeId": "amxj9tm3f1boo",
   "order": [
     "amv6cr9djcygh",
     "amv6cr8v7r2g5",
@@ -1617,8 +1617,8 @@
         ],
         "auction": {
           "currentPlayerId": "p1797011297102_6",
-          "currentBid": 13000,
-          "leadingTeamId": "t3",
+          "currentBid": 15000,
+          "leadingTeamId": "t2",
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
@@ -1662,8 +1662,8 @@
             "p1797149952097"
           ],
           "prevBid": {
-            "currentBid": 12000,
-            "leadingTeamId": "t4"
+            "currentBid": 14000,
+            "leadingTeamId": "t1"
           }
         }
       }
