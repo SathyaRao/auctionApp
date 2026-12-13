@@ -1163,7 +1163,7 @@
             "name": "Dakshu",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1619,13 +1619,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_2",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_1",
-            "p1797011297102_2",
             "p1797011297102_4",
             "p1797011297102_8",
             "p1797011297102_9",
