@@ -1120,13 +1120,14 @@
           {
             "id": "t2",
             "name": "Team Umamaheshwara",
-            "purse": 52000,
+            "purse": 43000,
             "players": [
               "p1797011297102_33",
               "p1797011297102_31",
               "p1797086214367_2",
               "p1797011949986_4",
-              "p1797011297102_2"
+              "p1797011297102_2",
+              "p1797011297102_38"
             ]
           },
           {
@@ -1462,9 +1463,9 @@
             "name": "Shrinivas",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 9000
           },
           {
             "id": "p1797011297102_39",
@@ -1639,23 +1640,19 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_38",
-          "currentBid": 9000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_19",
             "p1797011297102_34",
-            "p1797011297102_38",
             "p1797011949986_1",
             "p1797011949986_2",
             "p1797011949986_3",
             "p1797086214367_1"
           ],
-          "prevBid": {
-            "currentBid": 8000,
-            "leadingTeamId": "t3"
-          }
+          "prevBid": null
         }
       }
     }
