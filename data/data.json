@@ -1135,7 +1135,6 @@
             "name": "Pratham Eagles",
             "purse": 60000,
             "players": [
-              "p1797011297102_13",
               "p1797011297102_16",
               "p1797011297102_15",
               "p1797086214367_3",
@@ -1249,8 +1248,8 @@
             "name": "Pradeep",
             "category": "All-rounder",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t4",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
