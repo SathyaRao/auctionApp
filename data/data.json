@@ -1577,7 +1577,7 @@
             "name": "Sushanth Acharya",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -1651,7 +1651,6 @@
             "p1797011949986_1",
             "p1797011949986_2",
             "p1797011949986_3",
-            "p1797011949986_5",
             "p1797086214367_1",
             "p1797149952097"
           ],
