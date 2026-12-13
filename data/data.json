@@ -1119,12 +1119,13 @@
           {
             "id": "t2",
             "name": "Team Umamaheshwara",
-            "purse": 53000,
+            "purse": 52000,
             "players": [
               "p1797011297102_33",
               "p1797011297102_31",
               "p1797086214367_2",
-              "p1797011949986_4"
+              "p1797011949986_4",
+              "p1797011297102_2"
             ]
           },
           {
@@ -1179,9 +1180,9 @@
             "name": "Dakshu",
             "category": "Batsman",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 1000
           },
           {
             "id": "p1797011297102_3",
@@ -1635,13 +1636,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797011297102_2",
+          "currentPlayerId": "p1797086214365_0",
           "currentBid": 1000,
-          "leadingTeamId": "t2",
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797011297102_0",
-            "p1797011297102_2",
             "p1797011297102_4",
             "p1797011297102_19",
             "p1797011297102_28",
@@ -1655,10 +1655,7 @@
             "p1797086214367_1",
             "p1797149952097"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
