@@ -1131,7 +1131,8 @@
             "name": "Pratham Eagles",
             "purse": 100000,
             "players": [
-              "p1797011297102_13"
+              "p1797011297102_13",
+              "p1797011297102_16"
             ]
           }
         ],
@@ -1285,8 +1286,8 @@
             "name": "Prathik Kana",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t4",
             "price": 0
           },
           {
