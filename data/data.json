@@ -1,8 +1,9 @@
 {
   "schema": "multi-v1",
-  "activeId": "amxj9tm3f1boo",
+  "activeId": "amxqccmz3kp9n",
   "order": [
-    "amxj9tm3f1boo"
+    "amxj9tm3f1boo",
+    "amxqccmz3kp9n"
   ],
   "auctions": {
     "amxj9tm3f1boo": {
@@ -576,6 +577,25 @@
           "increment": 1000,
           "wheelIds": [],
           "prevBid": null
+        }
+      }
+    },
+    "amxqccmz3kp9n": {
+      "id": "amxqccmz3kp9n",
+      "name": "Eagle Trophy",
+      "state": {
+        "configured": false,
+        "purse": 100000,
+        "minSquad": 3,
+        "maxSquad": 8,
+        "teams": [],
+        "players": [],
+        "auction": {
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
+          "increment": 1000,
+          "wheelIds": null
         }
       }
     }
