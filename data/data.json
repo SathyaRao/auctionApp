@@ -60,8 +60,10 @@
           {
             "id": "t5",
             "name": "Bakeline Friends Moodubelle",
-            "purse": 100000,
-            "players": []
+            "purse": 85000,
+            "players": [
+              "p1797440802635_34"
+            ]
           }
         ],
         "players": [
@@ -376,9 +378,9 @@
             "name": "Sumanth b",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t5",
+            "price": 15000
           },
           {
             "id": "p1797440802635_35",
