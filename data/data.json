@@ -663,6 +663,15 @@
             "status": "available",
             "soldTo": null,
             "price": 0
+          },
+          {
+            "id": "p1797574709470",
+            "name": "Akshath",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
           }
         ],
         "auction": {
