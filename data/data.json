@@ -27,8 +27,7 @@
             "name": "Bhajarangi Cricketers",
             "purse": 100000,
             "players": [
-              "p1797440802634_31",
-              "p1797440802635_43"
+              "p1797440802634_31"
             ]
           },
           {
@@ -457,8 +456,8 @@
             "name": "Rajanna",
             "category": "All-rounder",
             "base": 1000,
-            "status": "sold",
-            "soldTo": "t1",
+            "status": "available",
+            "soldTo": null,
             "price": 0
           },
           {
