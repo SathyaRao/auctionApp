@@ -62,7 +62,8 @@
             "name": "Bakeline Friends Moodubelle",
             "purse": 85000,
             "players": [
-              "p1797440802635_34"
+              "p1797440802635_34",
+              "p1797440802634_26"
             ]
           }
         ],
@@ -306,8 +307,8 @@
             "name": "Sathya",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t5",
             "price": 0
           },
           {
