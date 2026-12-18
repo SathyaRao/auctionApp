@@ -43,9 +43,10 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 100000,
+            "purse": 85000,
             "players": [
-              "p1797440802633_14"
+              "p1797440802633_14",
+              "p1797440802633_9"
             ]
           },
           {
@@ -150,9 +151,9 @@
             "name": "Krishna kp",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 15000
           },
           {
             "id": "p1797440802633_10",
