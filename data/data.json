@@ -32,7 +32,9 @@
             "id": "t2",
             "name": "Dunhill Cricketers",
             "purse": 100000,
-            "players": []
+            "players": [
+              "p1797440802635_39"
+            ]
           },
           {
             "id": "t3",
@@ -410,8 +412,8 @@
             "name": "Vikram",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t2",
             "price": 0
           },
           {
