@@ -40,7 +40,9 @@
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
             "purse": 100000,
-            "players": []
+            "players": [
+              "p1797440802633_14"
+            ]
           },
           {
             "id": "t4",
@@ -187,8 +189,8 @@
             "name": "Prakash",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t3",
             "price": 0
           },
           {
