@@ -654,6 +654,15 @@
             "status": "available",
             "soldTo": null,
             "price": 0
+          },
+          {
+            "id": "p1797574705470",
+            "name": "Akash",
+            "category": "All-rounder",
+            "base": 1000,
+            "status": "available",
+            "soldTo": null,
+            "price": 0
           }
         ],
         "auction": {
