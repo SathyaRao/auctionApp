@@ -50,7 +50,9 @@
             "id": "t4",
             "name": "Aadhya Cricketers Moodubelle",
             "purse": 100000,
-            "players": []
+            "players": [
+              "p1797440802634_21"
+            ]
           },
           {
             "id": "t5",
@@ -254,8 +256,8 @@
             "name": "Sandeep p",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
+            "status": "sold",
+            "soldTo": "t4",
             "price": 0
           },
           {
