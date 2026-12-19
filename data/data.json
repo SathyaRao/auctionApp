@@ -45,10 +45,11 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 85000,
+            "purse": 61000,
             "players": [
               "p1797440802633_14",
-              "p1797440802633_9"
+              "p1797440802633_9",
+              "p1797440802635_45"
             ]
           },
           {
@@ -465,9 +466,9 @@
             "name": "Dishan",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 24000
           },
           {
             "id": "p1797440802635_46",
@@ -678,9 +679,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_45",
-          "currentBid": 24000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -711,7 +712,6 @@
             "p1797440802635_41",
             "p1797440802635_42",
             "p1797440802635_44",
-            "p1797440802635_45",
             "p1797440802635_46",
             "p1797440802635_47",
             "p1797440802635_48",
@@ -733,10 +733,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 23000,
-            "leadingTeamId": "t2"
-          }
+          "prevBid": null
         }
       }
     }
