@@ -65,13 +65,14 @@
           {
             "id": "t4",
             "name": "Aadhya Cricketers Moodubelle",
-            "purse": 28000,
+            "purse": 27000,
             "players": [
               "p1797440802634_21",
               "p1797440802633_11",
               "p1797440802635_57",
               "p1797440802635_61",
-              "p1797440802633_3"
+              "p1797440802633_3",
+              "p1797440802635_44"
             ]
           },
           {
@@ -470,9 +471,9 @@
             "name": "Vishal",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 1000
           },
           {
             "id": "p1797440802635_45",
@@ -692,9 +693,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_44",
-          "currentBid": 1000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -714,7 +715,6 @@
             "p1797440802635_40",
             "p1797440802635_41",
             "p1797440802635_42",
-            "p1797440802635_44",
             "p1797440802635_47",
             "p1797440802635_48",
             "p1797440802635_49",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
