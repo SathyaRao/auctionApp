@@ -92,13 +92,14 @@
           {
             "id": "t5",
             "name": "Bakeline Friends Moodubelle",
-            "purse": 28000,
+            "purse": 23000,
             "players": [
               "p1797440802635_34",
               "p1797440802634_26",
               "p1797440802633_4",
               "p1797440802633_8",
-              "p1797440802635_33"
+              "p1797440802635_33",
+              "p1797440802635_47"
             ]
           }
         ],
@@ -513,9 +514,9 @@
             "name": "Hariprasadh",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t5",
+            "price": 5000
           },
           {
             "id": "p1797440802635_48",
@@ -708,9 +709,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_47",
-          "currentBid": 4000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -721,17 +722,13 @@
             "p1797440802635_35",
             "p1797440802635_40",
             "p1797440802635_42",
-            "p1797440802635_47",
             "p1797440802635_48",
             "p1797440802635_49",
             "p1797440802635_53",
             "p1797440802635_55",
             "p1797440802635_63"
           ],
-          "prevBid": {
-            "currentBid": 3000,
-            "leadingTeamId": "t5"
-          }
+          "prevBid": null
         }
       }
     }
