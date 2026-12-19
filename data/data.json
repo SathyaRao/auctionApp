@@ -52,10 +52,11 @@
           {
             "id": "t4",
             "name": "Aadhya Cricketers Moodubelle",
-            "purse": 95000,
+            "purse": 94000,
             "players": [
               "p1797440802634_21",
-              "p1797440802633_11"
+              "p1797440802633_11",
+              "p1797440802635_57"
             ]
           },
           {
@@ -569,9 +570,9 @@
             "name": "Sachu kattingeri",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 1000
           },
           {
             "id": "p1797440802635_58",
@@ -674,9 +675,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_57",
-          "currentBid": 1000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -723,7 +724,6 @@
             "p1797440802635_54",
             "p1797440802635_55",
             "p1797440802635_56",
-            "p1797440802635_57",
             "p1797440802635_58",
             "p1797440802635_60",
             "p1797440802635_61",
@@ -736,10 +736,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
