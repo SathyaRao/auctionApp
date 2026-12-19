@@ -28,13 +28,14 @@
           {
             "id": "t1",
             "name": "Bhajarangi Cricketers",
-            "purse": 67000,
+            "purse": 47000,
             "players": [
               "p1797440802634_31",
               "p1797440802635_43",
               "p1797440802633_12",
               "p1797440802635_36",
-              "p1797440802633_5"
+              "p1797440802633_5",
+              "p1797440802635_46"
             ]
           },
           {
@@ -480,9 +481,9 @@
             "name": "Praveen b",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 20000
           },
           {
             "id": "p1797440802635_47",
@@ -684,9 +685,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_46",
-          "currentBid": 20000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -713,7 +714,6 @@
             "p1797440802635_41",
             "p1797440802635_42",
             "p1797440802635_44",
-            "p1797440802635_46",
             "p1797440802635_47",
             "p1797440802635_48",
             "p1797440802635_49",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 19000,
-            "leadingTeamId": "t5"
-          }
+          "prevBid": null
         }
       }
     }
