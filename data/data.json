@@ -53,12 +53,13 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 50000,
+            "purse": 44000,
             "players": [
               "p1797440802633_14",
               "p1797440802633_9",
               "p1797440802635_45",
-              "p1797440802633_2"
+              "p1797440802633_2",
+              "p1797440802635_58"
             ]
           },
           {
@@ -594,9 +595,9 @@
             "name": "Rajanish",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 6000
           },
           {
             "id": "p1797440802635_60",
@@ -690,9 +691,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_58",
-          "currentBid": 6000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -722,7 +723,6 @@
             "p1797440802635_53",
             "p1797440802635_55",
             "p1797440802635_56",
-            "p1797440802635_58",
             "p1797440802635_60",
             "p1797440802635_62",
             "p1797440802635_63",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 5000,
-            "leadingTeamId": "t4"
-          }
+          "prevBid": null
         }
       }
     }
