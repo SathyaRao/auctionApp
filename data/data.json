@@ -96,14 +96,15 @@
           {
             "id": "t5",
             "name": "Bakeline Friends Moodubelle",
-            "purse": 23000,
+            "purse": 15000,
             "players": [
               "p1797440802635_34",
               "p1797440802634_26",
               "p1797440802633_4",
               "p1797440802633_8",
               "p1797440802635_33",
-              "p1797440802635_47"
+              "p1797440802635_47",
+              "p1797440802633_0"
             ]
           }
         ],
@@ -113,9 +114,9 @@
             "name": "Ajay",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t5",
+            "price": 8000
           },
           {
             "id": "p1797440802633_1",
@@ -713,12 +714,11 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_0",
-          "currentBid": 8000,
-          "leadingTeamId": "t5",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
-            "p1797440802633_0",
             "p1797440802633_6",
             "p1797440802634_22",
             "p1797440802634_30",
@@ -728,10 +728,7 @@
             "p1797440802635_49",
             "p1797440802635_53"
           ],
-          "prevBid": {
-            "currentBid": 7000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
