@@ -71,7 +71,7 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 8000,
+            "purse": 7000,
             "players": [
               "p1797440802633_14",
               "p1797440802633_9",
@@ -81,7 +81,8 @@
               "p1797574557719",
               "p1797440802634_29",
               "p1797440802635_42",
-              "p1797574705470"
+              "p1797574705470",
+              "p1797440802634_25"
             ]
           },
           {
@@ -333,9 +334,9 @@
             "name": "Sathish",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 1000
           },
           {
             "id": "p1797440802634_26",
@@ -726,18 +727,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_25",
+          "currentPlayerId": "p1797574709470",
           "currentBid": 1000,
-          "leadingTeamId": "t3",
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
-            "p1797440802634_25",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
