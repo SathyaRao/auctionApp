@@ -30,7 +30,7 @@
           {
             "id": "t1",
             "name": "Bhajarangi Cricketers",
-            "purse": 12000,
+            "purse": 3000,
             "players": [
               "p1797440802634_31",
               "p1797440802635_43",
@@ -40,7 +40,8 @@
               "p1797440802635_46",
               "p1797440802634_28",
               "p1797440802634_19",
-              "p1797440802635_66"
+              "p1797440802635_66",
+              "p1797440802635_64"
             ]
           },
           {
@@ -649,9 +650,9 @@
             "name": "Subhash",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 9000
           },
           {
             "id": "p1797440802635_65",
@@ -700,9 +701,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_64",
-          "currentBid": 9000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -726,13 +727,9 @@
             "p1797440802635_60",
             "p1797440802635_62",
             "p1797440802635_63",
-            "p1797440802635_64",
             "p1797574705470"
           ],
-          "prevBid": {
-            "currentBid": 8000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
