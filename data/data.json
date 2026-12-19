@@ -49,7 +49,7 @@
           {
             "id": "t2",
             "name": "Dunhill Cricketers",
-            "purse": 22000,
+            "purse": 21000,
             "players": [
               "p1797440802635_39",
               "p1797440802633_10",
@@ -58,7 +58,8 @@
               "p1797440802635_37",
               "p1797440802635_60",
               "p1797440802635_50",
-              "p1797440802634_20"
+              "p1797440802634_20",
+              "p1797440802635_48"
             ]
           },
           {
@@ -523,9 +524,9 @@
             "name": "Chirag",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 1000
           },
           {
             "id": "p1797440802635_49",
@@ -709,9 +710,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_48",
-          "currentBid": 1000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -722,16 +723,12 @@
             "p1797440802635_35",
             "p1797440802635_40",
             "p1797440802635_42",
-            "p1797440802635_48",
             "p1797440802635_49",
             "p1797440802635_53",
             "p1797440802635_55",
             "p1797440802635_63"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
