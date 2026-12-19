@@ -76,10 +76,11 @@
           {
             "id": "t5",
             "name": "Bakeline Friends Moodubelle",
-            "purse": 85000,
+            "purse": 45000,
             "players": [
               "p1797440802635_34",
-              "p1797440802634_26"
+              "p1797440802634_26",
+              "p1797440802633_4"
             ]
           }
         ],
@@ -125,9 +126,9 @@
             "name": "Ashith",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t5",
+            "price": 40000
           },
           {
             "id": "p1797440802633_5",
@@ -689,13 +690,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_4",
-          "currentBid": 40000,
-          "leadingTeamId": "t5",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
-            "p1797440802633_4",
             "p1797440802633_6",
             "p1797440802633_8",
             "p1797440802633_13",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 39000,
-            "leadingTeamId": "t3"
-          }
+          "prevBid": null
         }
       }
     }
