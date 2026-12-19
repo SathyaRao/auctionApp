@@ -141,7 +141,7 @@
             "name": "Ivan",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -678,8 +678,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_7",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -690,7 +690,6 @@
             "p1797440802633_4",
             "p1797440802633_5",
             "p1797440802633_6",
-            "p1797440802633_7",
             "p1797440802633_8",
             "p1797440802633_13",
             "p1797440802633_15",
