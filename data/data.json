@@ -17,7 +17,7 @@
           {
             "id": "t0",
             "name": "Brutal Warriors",
-            "purse": 29000,
+            "purse": 15000,
             "players": [
               "p1797440802634_17",
               "p1797440802635_65",
@@ -26,7 +26,8 @@
               "p1797440802633_13",
               "p1797440802635_56",
               "p1797440802635_32",
-              "p1797440802635_35"
+              "p1797440802635_35",
+              "p1797440802635_49"
             ]
           },
           {
@@ -543,9 +544,9 @@
             "name": "Praveen pithrody",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 14000
           },
           {
             "id": "p1797440802635_50",
@@ -720,18 +721,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_49",
-          "currentBid": 14000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
-            "p1797440802634_30",
-            "p1797440802635_49"
+            "p1797440802634_30"
           ],
-          "prevBid": {
-            "currentBid": 13000,
-            "leadingTeamId": "t3"
-          }
+          "prevBid": null
         }
       }
     }
