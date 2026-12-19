@@ -51,11 +51,12 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 61000,
+            "purse": 50000,
             "players": [
               "p1797440802633_14",
               "p1797440802633_9",
-              "p1797440802635_45"
+              "p1797440802635_45",
+              "p1797440802633_2"
             ]
           },
           {
@@ -104,9 +105,9 @@
             "name": "Anandh",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 11000
           },
           {
             "id": "p1797440802633_3",
@@ -686,13 +687,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_2",
-          "currentBid": 11000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
-            "p1797440802633_2",
             "p1797440802633_4",
             "p1797440802633_6",
             "p1797440802633_8",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 10000,
-            "leadingTeamId": "t5"
-          }
+          "prevBid": null
         }
       }
     }
