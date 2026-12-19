@@ -17,7 +17,7 @@
           {
             "id": "t0",
             "name": "Brutal Warriors",
-            "purse": 37000,
+            "purse": 29000,
             "players": [
               "p1797440802634_17",
               "p1797440802635_65",
@@ -25,7 +25,8 @@
               "p1797440802633_1",
               "p1797440802633_13",
               "p1797440802635_56",
-              "p1797440802635_32"
+              "p1797440802635_32",
+              "p1797440802635_35"
             ]
           },
           {
@@ -416,9 +417,9 @@
             "name": "Sumanth c",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 8000
           },
           {
             "id": "p1797440802635_36",
@@ -719,19 +720,15 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_35",
-          "currentBid": 8000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802634_30",
-            "p1797440802635_35",
             "p1797440802635_49"
           ],
-          "prevBid": {
-            "currentBid": 7000,
-            "leadingTeamId": "t3"
-          }
+          "prevBid": null
         }
       }
     }
