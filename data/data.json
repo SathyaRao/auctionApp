@@ -17,9 +17,10 @@
           {
             "id": "t0",
             "name": "Brutal Warriors",
-            "purse": 100000,
+            "purse": 99000,
             "players": [
-              "p1797440802634_17"
+              "p1797440802634_17",
+              "p1797440802635_65"
             ]
           },
           {
@@ -637,9 +638,9 @@
             "name": "Prashanth kumar",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 1000
           },
           {
             "id": "p1797440802635_66",
@@ -679,9 +680,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_65",
-          "currentBid": 1000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -727,16 +728,12 @@
             "p1797440802635_62",
             "p1797440802635_63",
             "p1797440802635_64",
-            "p1797440802635_65",
             "p1797440802635_66",
             "p1797574557719",
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
