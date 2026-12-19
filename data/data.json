@@ -79,7 +79,7 @@
           {
             "id": "t4",
             "name": "Aadhya Cricketers Moodubelle",
-            "purse": 1000,
+            "purse": 0,
             "players": [
               "p1797440802634_21",
               "p1797440802633_11",
@@ -90,7 +90,8 @@
               "p1797440802635_52",
               "p1797440802635_63",
               "p1797440802635_55",
-              "p1797440802633_15"
+              "p1797440802633_15",
+              "p1797440802635_53"
             ]
           },
           {
@@ -573,9 +574,9 @@
             "name": "Santhu Belle",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 1000
           },
           {
             "id": "p1797440802635_54",
@@ -714,9 +715,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_53",
-          "currentBid": 1000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_6",
@@ -725,13 +726,9 @@
             "p1797440802635_35",
             "p1797440802635_40",
             "p1797440802635_42",
-            "p1797440802635_49",
-            "p1797440802635_53"
+            "p1797440802635_49"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
