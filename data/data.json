@@ -49,7 +49,7 @@
           {
             "id": "t2",
             "name": "Dunhill Cricketers",
-            "purse": 26000,
+            "purse": 22000,
             "players": [
               "p1797440802635_39",
               "p1797440802633_10",
@@ -57,7 +57,8 @@
               "p1797440802634_16",
               "p1797440802635_37",
               "p1797440802635_60",
-              "p1797440802635_50"
+              "p1797440802635_50",
+              "p1797440802634_20"
             ]
           },
           {
@@ -278,9 +279,9 @@
             "name": "Samarth",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 4000
           },
           {
             "id": "p1797440802634_21",
@@ -707,15 +708,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_20",
-          "currentBid": 4000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
             "p1797440802633_6",
             "p1797440802633_15",
-            "p1797440802634_20",
             "p1797440802634_22",
             "p1797440802634_30",
             "p1797440802635_35",
@@ -728,10 +728,7 @@
             "p1797440802635_55",
             "p1797440802635_63"
           ],
-          "prevBid": {
-            "currentBid": 3000,
-            "leadingTeamId": "t5"
-          }
+          "prevBid": null
         }
       }
     }
