@@ -56,13 +56,14 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 44000,
+            "purse": 36000,
             "players": [
               "p1797440802633_14",
               "p1797440802633_9",
               "p1797440802635_45",
               "p1797440802633_2",
-              "p1797440802635_58"
+              "p1797440802635_58",
+              "p1797574557719"
             ]
           },
           {
@@ -672,9 +673,9 @@
             "name": "Asif Thokoli",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 8000
           },
           {
             "id": "p1797574705470",
@@ -696,9 +697,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797574557719",
-          "currentBid": 8000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -728,13 +729,9 @@
             "p1797440802635_63",
             "p1797440802635_64",
             "p1797440802635_66",
-            "p1797574557719",
             "p1797574705470"
           ],
-          "prevBid": {
-            "currentBid": 7000,
-            "leadingTeamId": "t1"
-          }
+          "prevBid": null
         }
       }
     }
