@@ -27,12 +27,13 @@
           {
             "id": "t1",
             "name": "Bhajarangi Cricketers",
-            "purse": 74000,
+            "purse": 67000,
             "players": [
               "p1797440802634_31",
               "p1797440802635_43",
               "p1797440802633_12",
-              "p1797440802635_36"
+              "p1797440802635_36",
+              "p1797440802633_5"
             ]
           },
           {
@@ -126,9 +127,9 @@
             "name": "Ashwath",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 7000
           },
           {
             "id": "p1797440802633_6",
@@ -681,9 +682,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_5",
-          "currentBid": 7000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -691,7 +692,6 @@
             "p1797440802633_2",
             "p1797440802633_3",
             "p1797440802633_4",
-            "p1797440802633_5",
             "p1797440802633_6",
             "p1797440802633_8",
             "p1797440802633_13",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 6000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
