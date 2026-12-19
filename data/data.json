@@ -690,7 +690,7 @@
             "name": "Akash",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -705,8 +705,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797574705470",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -726,8 +726,7 @@
             "p1797440802635_53",
             "p1797440802635_55",
             "p1797440802635_62",
-            "p1797440802635_63",
-            "p1797574705470"
+            "p1797440802635_63"
           ],
           "prevBid": null
         }
