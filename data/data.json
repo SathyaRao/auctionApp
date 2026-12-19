@@ -548,7 +548,7 @@
             "name": "Sujith",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -680,8 +680,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_54",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -720,7 +720,6 @@
             "p1797440802635_50",
             "p1797440802635_52",
             "p1797440802635_53",
-            "p1797440802635_54",
             "p1797440802635_55",
             "p1797440802635_56",
             "p1797440802635_58",
