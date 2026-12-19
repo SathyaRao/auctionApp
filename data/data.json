@@ -25,11 +25,12 @@
           {
             "id": "t1",
             "name": "Bhajarangi Cricketers",
-            "purse": 90000,
+            "purse": 74000,
             "players": [
               "p1797440802634_31",
               "p1797440802635_43",
-              "p1797440802633_12"
+              "p1797440802633_12",
+              "p1797440802635_36"
             ]
           },
           {
@@ -382,9 +383,9 @@
             "name": "Sushil",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 16000
           },
           {
             "id": "p1797440802635_37",
@@ -676,9 +677,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_36",
-          "currentBid": 16000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -704,7 +705,6 @@
             "p1797440802635_32",
             "p1797440802635_33",
             "p1797440802635_35",
-            "p1797440802635_36",
             "p1797440802635_37",
             "p1797440802635_38",
             "p1797440802635_40",
@@ -734,10 +734,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 15000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
