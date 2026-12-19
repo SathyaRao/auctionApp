@@ -102,7 +102,7 @@
           {
             "id": "t5",
             "name": "Bakeline Friends Moodubelle",
-            "purse": 7000,
+            "purse": 6000,
             "players": [
               "p1797440802635_34",
               "p1797440802634_26",
@@ -112,7 +112,8 @@
               "p1797440802635_47",
               "p1797440802633_0",
               "p1797440802635_40",
-              "p1797440802633_6"
+              "p1797440802633_6",
+              "p1797440802635_41"
             ]
           }
         ],
@@ -473,9 +474,9 @@
             "name": "Vithesh",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t5",
+            "price": 1000
           },
           {
             "id": "p1797440802635_42",
@@ -722,24 +723,20 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_41",
+          "currentPlayerId": "p1797440802635_54",
           "currentBid": 1000,
-          "leadingTeamId": "t5",
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_7",
             "p1797440802634_23",
             "p1797440802634_25",
-            "p1797440802635_41",
             "p1797440802635_51",
             "p1797440802635_54",
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
