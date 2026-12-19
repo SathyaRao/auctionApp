@@ -53,7 +53,7 @@
           {
             "id": "t2",
             "name": "Dunhill Cricketers",
-            "purse": 8000,
+            "purse": 1000,
             "players": [
               "p1797440802635_39",
               "p1797440802633_10",
@@ -64,7 +64,8 @@
               "p1797440802635_50",
               "p1797440802634_20",
               "p1797440802635_48",
-              "p1797440802634_22"
+              "p1797440802634_22",
+              "p1797440802633_7"
             ]
           },
           {
@@ -188,9 +189,9 @@
             "name": "Ivan",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 7000
           },
           {
             "id": "p1797440802633_8",
@@ -725,20 +726,16 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_7",
-          "currentBid": 6000,
-          "leadingTeamId": "t5",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
-            "p1797440802633_7",
             "p1797440802634_25",
             "p1797440802635_51",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 5000,
-            "leadingTeamId": "t2"
-          }
+          "prevBid": null
         }
       }
     }
