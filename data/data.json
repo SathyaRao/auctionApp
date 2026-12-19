@@ -17,7 +17,7 @@
           {
             "id": "t0",
             "name": "Brutal Warriors",
-            "purse": 15000,
+            "purse": 1000,
             "players": [
               "p1797440802634_17",
               "p1797440802635_65",
@@ -27,7 +27,8 @@
               "p1797440802635_56",
               "p1797440802635_32",
               "p1797440802635_35",
-              "p1797440802635_49"
+              "p1797440802635_49",
+              "p1797440802634_30"
             ]
           },
           {
@@ -373,9 +374,9 @@
             "name": "Subramanya e",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 14000
           },
           {
             "id": "p1797440802634_31",
@@ -721,17 +722,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_30",
-          "currentBid": 14000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
-          "wheelIds": [
-            "p1797440802634_30"
-          ],
-          "prevBid": {
-            "currentBid": 13000,
-            "leadingTeamId": "t3"
-          }
+          "wheelIds": [],
+          "prevBid": null
         }
       }
     }
