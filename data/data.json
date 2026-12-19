@@ -59,14 +59,15 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 36000,
+            "purse": 35000,
             "players": [
               "p1797440802633_14",
               "p1797440802633_9",
               "p1797440802635_45",
               "p1797440802633_2",
               "p1797440802635_58",
-              "p1797574557719"
+              "p1797574557719",
+              "p1797440802634_29"
             ]
           },
           {
@@ -344,9 +345,9 @@
             "name": "Shreyas",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 1000
           },
           {
             "id": "p1797440802634_30",
@@ -701,9 +702,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_29",
-          "currentBid": 1000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -711,7 +712,6 @@
             "p1797440802633_15",
             "p1797440802634_20",
             "p1797440802634_22",
-            "p1797440802634_29",
             "p1797440802634_30",
             "p1797440802635_32",
             "p1797440802635_33",
@@ -729,10 +729,7 @@
             "p1797440802635_63",
             "p1797574705470"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
