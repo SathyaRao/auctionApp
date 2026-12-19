@@ -697,7 +697,7 @@
           "currentPlayerId": "p1797440802635_37",
           "currentBid": 1000,
           "leadingTeamId": null,
-          "increment": 1000,
+          "increment": 5000,
           "wheelIds": [
             "p1797440802633_0",
             "p1797440802633_6",
