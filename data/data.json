@@ -107,7 +107,7 @@
           {
             "id": "t5",
             "name": "Bakeline Friends Moodubelle",
-            "purse": 6000,
+            "purse": 5000,
             "players": [
               "p1797440802635_34",
               "p1797440802634_26",
@@ -118,7 +118,8 @@
               "p1797440802633_0",
               "p1797440802635_40",
               "p1797440802633_6",
-              "p1797440802635_41"
+              "p1797440802635_41",
+              "p1797440802635_54"
             ]
           }
         ],
@@ -596,9 +597,9 @@
             "name": "Sujith",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t5",
+            "price": 1000
           },
           {
             "id": "p1797440802635_55",
@@ -728,18 +729,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_54",
+          "currentPlayerId": "p1797440802635_51",
           "currentBid": 1000,
-          "leadingTeamId": "t5",
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
-            "p1797440802635_51",
-            "p1797440802635_54"
+            "p1797440802635_51"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": null
-          }
+          "prevBid": null
         }
       }
     }
