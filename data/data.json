@@ -17,10 +17,11 @@
           {
             "id": "t0",
             "name": "Brutal Warriors",
-            "purse": 99000,
+            "purse": 68000,
             "players": [
               "p1797440802634_17",
-              "p1797440802635_65"
+              "p1797440802635_65",
+              "p1797440802635_38"
             ]
           },
           {
@@ -404,9 +405,9 @@
             "name": "Vikesh rao",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 31000
           },
           {
             "id": "p1797440802635_39",
@@ -680,9 +681,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_38",
-          "currentBid": 31000,
-          "leadingTeamId": "t0",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -708,7 +709,6 @@
             "p1797440802635_33",
             "p1797440802635_35",
             "p1797440802635_37",
-            "p1797440802635_38",
             "p1797440802635_40",
             "p1797440802635_41",
             "p1797440802635_42",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 30000,
-            "leadingTeamId": "t5"
-          }
+          "prevBid": null
         }
       }
     }
