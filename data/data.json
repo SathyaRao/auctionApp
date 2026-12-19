@@ -450,7 +450,7 @@
             "name": "Vithesh",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -699,8 +699,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_41",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -716,7 +716,6 @@
             "p1797440802635_33",
             "p1797440802635_35",
             "p1797440802635_40",
-            "p1797440802635_41",
             "p1797440802635_42",
             "p1797440802635_47",
             "p1797440802635_48",
