@@ -28,7 +28,7 @@
           {
             "id": "t1",
             "name": "Bhajarangi Cricketers",
-            "purse": 27000,
+            "purse": 23000,
             "players": [
               "p1797440802634_31",
               "p1797440802635_43",
@@ -36,7 +36,8 @@
               "p1797440802635_36",
               "p1797440802633_5",
               "p1797440802635_46",
-              "p1797440802634_28"
+              "p1797440802634_28",
+              "p1797440802634_19"
             ]
           },
           {
@@ -255,9 +256,9 @@
             "name": "Raxon",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 4000
           },
           {
             "id": "p1797440802634_20",
@@ -693,16 +694,15 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_19",
-          "currentBid": 4000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
             "p1797440802633_6",
             "p1797440802633_13",
             "p1797440802633_15",
-            "p1797440802634_19",
             "p1797440802634_20",
             "p1797440802634_22",
             "p1797440802634_23",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 3000,
-            "leadingTeamId": "t2"
-          }
+          "prevBid": null
         }
       }
     }
