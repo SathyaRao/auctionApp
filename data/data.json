@@ -42,10 +42,11 @@
           {
             "id": "t2",
             "name": "Dunhill Cricketers",
-            "purse": 85000,
+            "purse": 55000,
             "players": [
               "p1797440802635_39",
-              "p1797440802633_10"
+              "p1797440802633_10",
+              "p1797440802634_27"
             ]
           },
           {
@@ -312,9 +313,9 @@
             "name": "Shiv",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t2",
+            "price": 30000
           },
           {
             "id": "p1797440802634_28",
@@ -687,9 +688,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_27",
-          "currentBid": 30000,
-          "leadingTeamId": "t2",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -703,7 +704,6 @@
             "p1797440802634_20",
             "p1797440802634_22",
             "p1797440802634_23",
-            "p1797440802634_27",
             "p1797440802634_29",
             "p1797440802634_30",
             "p1797440802635_32",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 29000,
-            "leadingTeamId": "t5"
-          }
+          "prevBid": null
         }
       }
     }
