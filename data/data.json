@@ -31,7 +31,7 @@
           {
             "id": "t1",
             "name": "Bhajarangi Cricketers",
-            "purse": 3000,
+            "purse": 1000,
             "players": [
               "p1797440802634_31",
               "p1797440802635_43",
@@ -42,7 +42,8 @@
               "p1797440802634_28",
               "p1797440802634_19",
               "p1797440802635_66",
-              "p1797440802635_64"
+              "p1797440802635_64",
+              "p1797440802635_62"
             ]
           },
           {
@@ -636,9 +637,9 @@
             "name": "Manja kunjar",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 2000
           },
           {
             "id": "p1797440802635_63",
@@ -705,9 +706,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_62",
-          "currentBid": 2000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -725,13 +726,9 @@
             "p1797440802635_49",
             "p1797440802635_53",
             "p1797440802635_55",
-            "p1797440802635_62",
             "p1797440802635_63"
           ],
-          "prevBid": {
-            "currentBid": 1000,
-            "leadingTeamId": "t2"
-          }
+          "prevBid": null
         }
       }
     }
