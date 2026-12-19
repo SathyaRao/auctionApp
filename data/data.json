@@ -298,7 +298,7 @@
             "name": "Sangamesh",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -700,8 +700,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_23",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -710,7 +710,6 @@
             "p1797440802633_15",
             "p1797440802634_20",
             "p1797440802634_22",
-            "p1797440802634_23",
             "p1797440802634_29",
             "p1797440802634_30",
             "p1797440802635_32",
