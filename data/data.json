@@ -58,12 +58,13 @@
           {
             "id": "t4",
             "name": "Aadhya Cricketers Moodubelle",
-            "purse": 83000,
+            "purse": 28000,
             "players": [
               "p1797440802634_21",
               "p1797440802633_11",
               "p1797440802635_57",
-              "p1797440802635_61"
+              "p1797440802635_61",
+              "p1797440802633_3"
             ]
           },
           {
@@ -109,9 +110,9 @@
             "name": "Anith",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 55000
           },
           {
             "id": "p1797440802633_4",
@@ -682,15 +683,14 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_3",
-          "currentBid": 54000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
             "p1797440802633_1",
             "p1797440802633_2",
-            "p1797440802633_3",
             "p1797440802633_4",
             "p1797440802633_6",
             "p1797440802633_8",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 53000,
-            "leadingTeamId": "t4"
-          }
+          "prevBid": null
         }
       }
     }
