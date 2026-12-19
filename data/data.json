@@ -283,7 +283,7 @@
             "name": "Sathish",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           },
@@ -676,8 +676,8 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802634_25",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -697,7 +697,6 @@
             "p1797440802634_20",
             "p1797440802634_22",
             "p1797440802634_23",
-            "p1797440802634_25",
             "p1797440802634_27",
             "p1797440802634_28",
             "p1797440802634_29",
