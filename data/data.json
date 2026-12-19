@@ -65,7 +65,7 @@
           {
             "id": "t3",
             "name": "Youngstar Cricketers Pamboor",
-            "purse": 35000,
+            "purse": 15000,
             "players": [
               "p1797440802633_14",
               "p1797440802633_9",
@@ -73,7 +73,8 @@
               "p1797440802633_2",
               "p1797440802635_58",
               "p1797574557719",
-              "p1797440802634_29"
+              "p1797440802634_29",
+              "p1797440802635_42"
             ]
           },
           {
@@ -477,9 +478,9 @@
             "name": "Nithesh munna",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t3",
+            "price": 20000
           },
           {
             "id": "p1797440802635_43",
@@ -717,21 +718,17 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_42",
-          "currentBid": 20000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802634_22",
             "p1797440802634_30",
             "p1797440802635_35",
-            "p1797440802635_42",
             "p1797440802635_49"
           ],
-          "prevBid": {
-            "currentBid": 19000,
-            "leadingTeamId": "t2"
-          }
+          "prevBid": null
         }
       }
     }
