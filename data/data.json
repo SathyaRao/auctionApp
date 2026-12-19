@@ -25,10 +25,11 @@
           {
             "id": "t1",
             "name": "Bhajarangi Cricketers",
-            "purse": 95000,
+            "purse": 90000,
             "players": [
               "p1797440802634_31",
-              "p1797440802635_43"
+              "p1797440802635_43",
+              "p1797440802633_12"
             ]
           },
           {
@@ -183,9 +184,9 @@
             "name": "Prajwal",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t1",
+            "price": 5000
           },
           {
             "id": "p1797440802633_13",
@@ -675,9 +676,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_12",
-          "currentBid": 5000,
-          "leadingTeamId": "t1",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -689,7 +690,6 @@
             "p1797440802633_6",
             "p1797440802633_7",
             "p1797440802633_8",
-            "p1797440802633_12",
             "p1797440802633_13",
             "p1797440802633_15",
             "p1797440802634_16",
@@ -736,10 +736,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 4000,
-            "leadingTeamId": "t0"
-          }
+          "prevBid": null
         }
       }
     }
