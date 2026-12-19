@@ -54,11 +54,12 @@
           {
             "id": "t4",
             "name": "Aadhya Cricketers Moodubelle",
-            "purse": 94000,
+            "purse": 83000,
             "players": [
               "p1797440802634_21",
               "p1797440802633_11",
-              "p1797440802635_57"
+              "p1797440802635_57",
+              "p1797440802635_61"
             ]
           },
           {
@@ -599,9 +600,9 @@
             "name": "Subramanya p",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t4",
+            "price": 11000
           },
           {
             "id": "p1797440802635_62",
@@ -677,9 +678,9 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802635_61",
-          "currentBid": 11000,
-          "leadingTeamId": "t4",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
@@ -724,7 +725,6 @@
             "p1797440802635_56",
             "p1797440802635_58",
             "p1797440802635_60",
-            "p1797440802635_61",
             "p1797440802635_62",
             "p1797440802635_63",
             "p1797440802635_64",
@@ -734,10 +734,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 10000,
-            "leadingTeamId": "t5"
-          }
+          "prevBid": null
         }
       }
     }
