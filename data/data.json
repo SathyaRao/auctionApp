@@ -17,11 +17,12 @@
           {
             "id": "t0",
             "name": "Brutal Warriors",
-            "purse": 68000,
+            "purse": 64000,
             "players": [
               "p1797440802634_17",
               "p1797440802635_65",
-              "p1797440802635_38"
+              "p1797440802635_38",
+              "p1797440802633_1"
             ]
           },
           {
@@ -92,9 +93,9 @@
             "name": "Amith",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
-            "soldTo": null,
-            "price": 0
+            "status": "sold",
+            "soldTo": "t0",
+            "price": 4000
           },
           {
             "id": "p1797440802633_2",
@@ -683,13 +684,12 @@
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797440802633_1",
-          "currentBid": 3000,
-          "leadingTeamId": "t3",
+          "currentPlayerId": null,
+          "currentBid": 0,
+          "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
             "p1797440802633_0",
-            "p1797440802633_1",
             "p1797440802633_2",
             "p1797440802633_4",
             "p1797440802633_6",
@@ -732,10 +732,7 @@
             "p1797574705470",
             "p1797574709470"
           ],
-          "prevBid": {
-            "currentBid": 2000,
-            "leadingTeamId": "t2"
-          }
+          "prevBid": null
         }
       }
     }
