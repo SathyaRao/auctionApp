@@ -732,7 +732,10 @@
           "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
-          "wheelIds": [],
+          "wheelIds": [
+            "p1797440802635_51",
+            "p1797440802635_54"
+          ],
           "prevBid": null
         }
       }
