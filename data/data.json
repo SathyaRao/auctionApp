@@ -690,14 +690,14 @@
             "name": "Akshath",
             "category": "All-rounder",
             "base": 1000,
-            "status": "available",
+            "status": "unsold",
             "soldTo": null,
             "price": 0
           }
         ],
         "auction": {
-          "currentPlayerId": "p1797574709470",
-          "currentBid": 1000,
+          "currentPlayerId": null,
+          "currentBid": 0,
           "leadingTeamId": null,
           "increment": 1000,
           "wheelIds": [
@@ -729,8 +729,7 @@
             "p1797440802635_64",
             "p1797440802635_66",
             "p1797574557719",
-            "p1797574705470",
-            "p1797574709470"
+            "p1797574705470"
           ],
           "prevBid": null
         }
